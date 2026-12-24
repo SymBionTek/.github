@@ -19,6 +19,6 @@ Ich arbeite mit Vorständen und Unternehmern an der Zukunft ihres Geschäfts. Mi
 
 I work with business leaders and their teams to turn strategic decisions into working systems. My focus is on traceable data, transparent models and software that teams can operate independently.
 
-[Website](https://symbiontek.com) · [Vertrauliches Gespräch anfragen](mailto:kontakt@symbiontek.com)
+[Website](https://schwanconsulting.tech) · [Vertrauliches Gespräch anfragen](mailto:kontakt@symbiontek.com)
 
 Bitte melden Sie Sicherheitsprobleme vertraulich per E-Mail und veröffentlichen Sie keine Kundendaten in Issues.
